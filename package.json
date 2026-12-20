@@ -1,0 +1,15 @@
+{
+  "name": "snail-race",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["backend", "frontend"],
+  "scripts": {
+    "chain": "npm run chain --workspace backend",
+    "compile": "npm run compile --workspace backend",
+    "fund": "node backend/scripts/fund.cjs",
+    "dev": "npm run dev --workspace frontend",
+    "build": "npm run build --workspace frontend",
+    "test": "node --test --experimental-test-isolation=none --test-reporter=spec test/*.test.cjs"
+  },
+  "engines": { "node": ">=22.12.0" }
+}
