@@ -1,0 +1,32 @@
+# Zaleznosci i wyniki budowania
+node_modules/
+dist/
+artifacts/
+coverage/
+test-results/
+*.tsbuildinfo
+*.log
+
+# Lokalna siec, wdrozenie i sekrety
+/backend/.chain/
+/backend/.chain-backups/
+/frontend/public/deployment.json
+*.local.json
+.env
+.env.*
+!.env.example
+
+# Remix i narzedzia lokalne
+.deps/
+.states/
+*.AppImage
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Do dokonczenia
+test
+
+# Raport
+*.pdf
