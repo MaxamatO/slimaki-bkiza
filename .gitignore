@@ -24,9 +24,3 @@ test-results/
 .idea/
 .DS_Store
 Thumbs.db
-
-# Do dokonczenia
-test
-
-# Raport
-*.pdf

@@ -88,7 +88,7 @@ Kontrakt wdrażaj przez Remix IDE:
 
 ## Testy i kompilacja
 
-Testy w tym commicie zostały dodane do gitignore, ponieważ nie są gotowe.
+![testy](test/slimaki-testy.png "Ślimacze testy")
 
 ```bash
 npm test            # testy jednostkowe kontraktu
@@ -102,5 +102,5 @@ npm run build       # sprawdzenie TypeScript i kompilacja frontendu do frontend/
 | `contracts/` | Kontrakt Solidity |
 | `frontend/` | Interfejs React, TypeScript, Vite i ethers |
 | `backend/scripts/` | Uruchamianie Ganache, kompilacja i ręczne zasilanie |
-| `test/` | Testy jednostkowe kontraktu w JavaScript i helpery |
+| `test/` | Testy jednostkowe kontraktu w JavaScript (Truffle) |
 | `scripts/` | Opcjonalne skrypty do ręcznej pracy w Remix - głównie używane podczas developmentu do weryfikacji |
